@@ -9,9 +9,13 @@ I'm Stefano Scolari, a graphics researcher and engineer. My interests and passio
 
 **nozbufferallowed** is where I keep notes, experiments, half-ass baked ideas, and some deep dives into whatever GFX rabbit hole I've fallen down. No z-buffer should be allowed.
 
+## Some of my work
+- [Perf-gs](https://electronicarts.github.io/perf-gs/): **3D Gaussian Splatting in 10 seconds**. I built the fastest (as of November 2026) publicly availble iterative 3DGS trainer in the world. I wanted to have an efficient, extensible, cross-vendor, dependency-free & low VRAM differentiable trainer that allowed quick experimentation & deployment on all hardware and OSs.
+- [Mesh2Splat](https://github.com/electronicarts/mesh2splat): Mesh2Splat is a fast surface splatting approach used to convert 3D meshes into 3DGS (3D Gaussian Splatting) models by exploiting the rasterizer's interpolator. It was the first available optimization-free method to convert meshes into splats, and allows to perform convertions in ~0.5ms per mesh. 
+
 ## Resume
 
-I'm an **R&D Rendering Developer at EA SEED** in Montreal, where I work on 3D Gaussian Splatting, GPU optimization, and occasional engine rendering across Halcyon, Frostbite and UE5.</br>
+I'm an **R&D Rendering Developer at EA SEED** in Montreal, where I work on Neural & Differentiable Rendering, 3D Gaussian Splatting, GPU optimization, and occasional engine rendering across Frostbite and UE5.<br>
 Before that I did my MSc thesis at [SEED](https://www.ea.com/seed) where I created [Mesh2Splat](https://github.com/electronicarts/mesh2splat), and interned at the European Space Agency and Warner Bros. Discovery.
 
 - **Now**: R&D Rendering Developer, Electronic Arts > Montreal, 2024–present

@@ -3,6 +3,19 @@ hr {
   margin-bottom: 20px;
 }
 
+.repo-card {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0.2rem 0.45rem;
+  border: 1px solid #dedede;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
 /* Post navigation links */
 .post_navi {
   display: flex;

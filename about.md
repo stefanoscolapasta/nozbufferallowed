@@ -34,7 +34,7 @@ I'm Stefano Scolari, a graphics researcher and engineer. My interests and passio
 I'm an **R&D Rendering Developer at EA SEED** in Montreal, where I work on Neural & Differentiable Rendering, 3D Gaussian Splatting, GPU optimization, and occasional engine rendering across Frostbite and UE5.<br>
 Before that I did my MSc thesis at [SEED](https://www.ea.com/seed) where I created [Mesh2Splat](https://github.com/electronicarts/mesh2splat), and interned at the European Space Agency and Warner Bros. Discovery.
 
-- **Now**: R&D Rendering Developer, Electronic Arts > Montreal, 2024–present
+- **Now**: R&D Rendering Developer, Electronic Arts > Montreal, 2024-present
 
 - **Working with**: C++, Slang, HLSL, GLSL, DX12, Python, 3DGS, ML
 

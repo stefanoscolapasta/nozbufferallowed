@@ -1,6 +1,10 @@
 # Optimizing 3DGS to train in seconds
 
+## NOTE: THIS POST IS WIP
+There is so much that has not been included in this post that it's criminal to even see it as a draft.
+
 ## A great local optima
+
 
 I've been working on 3DGS for almost 3 years at this point, while at EA I spent a lot of time optimizing what we'd call the forward (fwd) part of the pipeline, er the rasterization of the primitive. If you want to ship splats on consumer hardware (for whatever reason), that's what you should, at least initially, care about.<br>
 Last year though, I started prototyping some stuff in GIGI (great framework to experiment with GFX programming techniques at the speed of light, thank you Alan, its an amazing piece of software). I had heard about Slang, so I decided to prototype a 2d gaussian trainer in it.<br>

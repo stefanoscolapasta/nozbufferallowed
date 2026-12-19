@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 368" width="640" height="368" role="img" aria-labelledby="t d">
+<title id="t">Which scenes got faster?</title><desc id="d">Trial A minus the published RTX 4090 Ultrafast loop. All four indoor scenes got faster. The five outdoor scenes got slower.</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}</style>
+<text x="2" y="22" font-size="17" text-anchor="start" fill="#4b6069" font-weight="400">Loop change</text>
+<text x="153" y="22" font-size="17" text-anchor="start" fill="#00766c" font-weight="600">Faster</text>
+<text x="487" y="22" font-size="17" text-anchor="middle" fill="#4b6069" font-weight="400">0</text>
+<text x="635" y="22" font-size="17" text-anchor="end" fill="#ad481a" font-weight="600">Slower</text>
+<line x1="487" x2="487" y1="33" y2="359" stroke="#a6b7bc" stroke-width="1.5" />
+<line x1="487" x2="215.975" y1="54" y2="54" stroke="#00766c" stroke-width="10" />
+<text x="1" y="60" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Kitchen</text>
+<text x="205.975" y="60" font-size="17" text-anchor="end" fill="#00766c" font-weight="600">−2.04 s</text>
+<line x1="487" x2="233.756" y1="88" y2="88" stroke="#00766c" stroke-width="10" />
+<text x="1" y="94" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Counter</text>
+<text x="223.756" y="94" font-size="17" text-anchor="end" fill="#00766c" font-weight="600">−1.90 s</text>
+<line x1="487" x2="282.893" y1="122" y2="122" stroke="#00766c" stroke-width="10" />
+<text x="1" y="128" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Bonsai</text>
+<text x="272.893" y="128" font-size="17" text-anchor="end" fill="#00766c" font-weight="600">−1.53 s</text>
+<line x1="487" x2="340.848" y1="156" y2="156" stroke="#00766c" stroke-width="10" />
+<text x="1" y="162" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Room</text>
+<text x="330.848" y="162" font-size="17" text-anchor="end" fill="#00766c" font-weight="600">−1.10 s</text>
+<line x1="0" x2="635" y1="179" y2="179" stroke="#dbe3e6" stroke-width="1" />
+<line x1="487" x2="498.433" y1="202" y2="202" stroke="#ad481a" stroke-width="10" />
+<text x="1" y="208" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Bicycle</text>
+<text x="508.433" y="208" font-size="17" text-anchor="start" fill="#ad481a" font-weight="600">+0.09 s</text>
+<line x1="487" x2="511.834" y1="236" y2="236" stroke="#ad481a" stroke-width="10" />
+<text x="1" y="242" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Stump</text>
+<text x="521.834" y="242" font-size="17" text-anchor="start" fill="#ad481a" font-weight="600">+0.19 s</text>
+<line x1="487" x2="520.957" y1="270" y2="270" stroke="#ad481a" stroke-width="10" />
+<text x="1" y="276" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Garden</text>
+<text x="530.957" y="276" font-size="17" text-anchor="start" fill="#ad481a" font-weight="600">+0.26 s</text>
+<line x1="487" x2="540.112" y1="304" y2="304" stroke="#ad481a" stroke-width="10" />
+<text x="1" y="310" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Flowers</text>
+<text x="550.112" y="310" font-size="17" text-anchor="start" fill="#ad481a" font-weight="600">+0.40 s</text>
+<line x1="487" x2="556.14" y1="338" y2="338" stroke="#ad481a" stroke-width="10" />
+<text x="1" y="344" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Treehill</text>
+<text x="566.14" y="344" font-size="17" text-anchor="start" fill="#ad481a" font-weight="600">+0.52 s</text>
+</svg>

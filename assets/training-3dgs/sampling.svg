@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 293" width="640" height="293" role="img" aria-labelledby="t d">
+<title id="t">How much of the image needs a gradient?</title><desc id="d">Time on the horizontal axis and test PSNR on the vertical. Going below one quarter saved little time and cost image quality in the RTX 3090 sweep.</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}</style>
+<text x="56" y="244" font-size="17" text-anchor="end" fill="#4b6069" font-weight="400">25.8</text>
+<line x1="71" x2="610" y1="238" y2="238" stroke="#dbe3e6" stroke-width="1" />
+<text x="56" y="191.6" font-size="17" text-anchor="end" fill="#4b6069" font-weight="400">26.0</text>
+<line x1="71" x2="610" y1="185.6" y2="185.6" stroke="#dbe3e6" stroke-width="1" />
+<text x="56" y="139.2" font-size="17" text-anchor="end" fill="#4b6069" font-weight="400">26.2</text>
+<line x1="71" x2="610" y1="133.2" y2="133.2" stroke="#dbe3e6" stroke-width="1" />
+<text x="56" y="86.8" font-size="17" text-anchor="end" fill="#4b6069" font-weight="400">26.4</text>
+<line x1="71" x2="610" y1="80.8" y2="80.8" stroke="#dbe3e6" stroke-width="1" />
+<text x="127" y="265" font-size="17" text-anchor="middle" fill="#4b6069" font-weight="400">32 s</text>
+<text x="235" y="265" font-size="17" text-anchor="middle" fill="#4b6069" font-weight="400">34 s</text>
+<text x="343" y="265" font-size="17" text-anchor="middle" fill="#4b6069" font-weight="400">36 s</text>
+<text x="451" y="265" font-size="17" text-anchor="middle" fill="#4b6069" font-weight="400">38 s</text>
+<text x="559" y="265" font-size="17" text-anchor="middle" fill="#4b6069" font-weight="400">40 s</text>
+<text x="72" y="21" font-size="17" text-anchor="start" fill="#4b6069" font-weight="400">Held-out PSNR (dB)</text>
+<text x="610" y="21" font-size="16" text-anchor="end" fill="#4b6069" font-weight="400">Labels show sampled pixels</text>
+<path d="M116.20,227.00 L175.60,110.93 L299.80,74.77 L445.60,75.56 L580.60,64.29" stroke="#00766c" fill="none" stroke-width="2.7" />
+<circle cx="116.2" cy="226.996" r="5.6" fill="#ad481a"/>
+<text x="130.2" y="228.996" font-size="18" text-anchor="start" fill="#ad481a" font-weight="600">10%</text>
+<circle cx="175.6" cy="110.93" r="5.6" fill="#00766c"/>
+<text x="162.6" y="96.93" font-size="18" text-anchor="middle" fill="#00766c" font-weight="600">25%</text>
+<circle cx="299.8" cy="74.774" r="5.6" fill="#00766c"/>
+<text x="299.8" y="57.774" font-size="18" text-anchor="middle" fill="#00766c" font-weight="600">50%</text>
+<circle cx="445.6" cy="75.56" r="5.6" fill="#00766c"/>
+<text x="445.6" y="58.56" font-size="18" text-anchor="middle" fill="#00766c" font-weight="600">75%</text>
+<circle cx="580.6" cy="64.294" r="5.6" fill="#00766c"/>
+<text x="580.6" y="47.294" font-size="18" text-anchor="middle" fill="#00766c" font-weight="600">100%</text>
+</svg>

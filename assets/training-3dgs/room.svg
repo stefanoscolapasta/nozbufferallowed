@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 291" width="640" height="291" role="img" aria-labelledby="t d">
+<title id="t">Which passes got cheaper on Room?</title><desc id="d">Fixed 0.95 million splats, SH3. Binning fell from 3.98 to 1.44 milliseconds, accounting for 60 percent of the 4.25 milliseconds saved.</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}</style>
+<text x="1" y="22" font-size="18" text-anchor="start" fill="#4b6069" font-weight="400">GPU time per step</text>
+<text x="521" y="22" font-size="17" text-anchor="end" fill="#4b6069" font-weight="600">Before</text>
+<text x="634" y="22" font-size="17" text-anchor="end" fill="#00766c" font-weight="600">After</text>
+<line x1="1" x2="634" y1="34" y2="34" stroke="#dbe3e6" stroke-width="1" />
+<text x="1" y="64" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Project + shade</text>
+<line x1="177" x2="205" y1="53" y2="53" stroke="#a8b6bb" stroke-width="7" />
+<line x1="177" x2="194" y1="63" y2="63" stroke="#00766c" stroke-width="7" />
+<text x="521" y="64" font-size="18" text-anchor="end" fill="#4b6069" font-weight="400">0.56 ms</text>
+<text x="634" y="64" font-size="18" text-anchor="end" fill="#00766c" font-weight="400">0.34 ms</text>
+<text x="1" y="104" font-size="18" text-anchor="start" fill="#172b35" font-weight="650">Bin + sort</text>
+<line x1="177" x2="376" y1="93" y2="93" stroke="#a8b6bb" stroke-width="7" />
+<line x1="177" x2="249" y1="103" y2="103" stroke="#00766c" stroke-width="7" />
+<text x="521" y="104" font-size="18" text-anchor="end" fill="#4b6069" font-weight="650">3.98 ms</text>
+<text x="634" y="104" font-size="18" text-anchor="end" fill="#00766c" font-weight="650">1.44 ms</text>
+<text x="1" y="144" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Rasterize</text>
+<line x1="177" x2="254.5" y1="133" y2="133" stroke="#a8b6bb" stroke-width="7" />
+<line x1="177" x2="232" y1="143" y2="143" stroke="#00766c" stroke-width="7" />
+<text x="521" y="144" font-size="18" text-anchor="end" fill="#4b6069" font-weight="400">1.55 ms</text>
+<text x="634" y="144" font-size="18" text-anchor="end" fill="#00766c" font-weight="400">1.10 ms</text>
+<text x="1" y="184" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Backward raster</text>
+<line x1="177" x2="405" y1="173" y2="173" stroke="#a8b6bb" stroke-width="7" />
+<line x1="177" x2="353.5" y1="183" y2="183" stroke="#00766c" stroke-width="7" />
+<text x="521" y="184" font-size="18" text-anchor="end" fill="#4b6069" font-weight="400">4.56 ms</text>
+<text x="634" y="184" font-size="18" text-anchor="end" fill="#00766c" font-weight="400">3.53 ms</text>
+<text x="1" y="224" font-size="18" text-anchor="start" fill="#172b35" font-weight="400">Other passes</text>
+<line x1="177" x2="294" y1="213" y2="213" stroke="#a8b6bb" stroke-width="7" />
+<line x1="177" x2="293.5" y1="223" y2="223" stroke="#00766c" stroke-width="7" />
+<text x="521" y="224" font-size="18" text-anchor="end" fill="#4b6069" font-weight="400">2.34 ms</text>
+<text x="634" y="224" font-size="18" text-anchor="end" fill="#00766c" font-weight="400">2.33 ms</text>
+<text x="1" y="276" font-size="18" text-anchor="start" fill="#172b35" font-weight="650">Whole step</text>
+<line x1="1" x2="634" y1="244" y2="244" stroke="#dbe3e6" stroke-width="1" />
+<text x="521" y="276" font-size="18" text-anchor="end" fill="#4b6069" font-weight="650">12.99 ms</text>
+<text x="634" y="276" font-size="18" text-anchor="end" fill="#00766c" font-weight="650">8.74 ms</text>
+</svg>

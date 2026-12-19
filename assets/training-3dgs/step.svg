@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 164" width="640" height="164" role="img" aria-labelledby="title desc">
+  <title id="title">The same Stump training step, two ways</title>
+  <desc id="desc">On the RTX 4090 the median GPU step went from 13.38 to 3.59 ms. Raster backward went from 11.21 to 1.40 ms, leaving just over 2 ms of other work in each step.</desc>
+  <style>text{font:18px system-ui,Segoe UI,sans-serif;fill:#253f48;font-variant-numeric:tabular-nums}.value{font-size:16px;font-weight:600;fill:white;text-anchor:middle}.total{text-anchor:end;font-weight:600}</style>
+  <rect x="109" y="9" width="14" height="14" fill="#006b62"/><text x="132" y="23">Raster backward</text>
+  <rect x="310" y="9" width="14" height="14" fill="#c1d1d5"/><text x="333" y="23">Rest of step</text>
+  <text x="638" y="23" class="total">GPU step</text>
+  <text x="0" y="74">Per pixel</text>
+  <rect x="109" y="51" width="434.97" height="34" rx="2" fill="#c1d1d5"/>
+  <rect x="109" y="51" width="364.45" height="34" rx="2" fill="#006b62"/>
+  <text x="291" y="74" class="value">11.21</text>
+  <text x="638" y="74" class="total">13.38 ms</text>
+  <text x="0" y="132">Per splat</text>
+  <rect x="109" y="109" width="116.57" height="34" rx="2" fill="#c1d1d5"/>
+  <rect x="109" y="109" width="45.60" height="34" rx="2" fill="#006b62"/>
+  <text x="132" y="132" class="value">1.40</text>
+  <text x="638" y="132" class="total">3.59 ms</text>
+</svg>

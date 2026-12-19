@@ -1,0 +1,280 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "backend": "Vulkan",
+  "driver": "610.88",
+  "git": "fa6cf3e690393c47320f545ce8797bdcd05c5111",
+  "slangpy": "0.42.0",
+  "ply": "stump.ply",
+  "ply_sha256": "f6c55616345400e5de0b43ff5344e7cfbbb4bca1e2d5bcc7b70cc31c93c2bd93",
+  "fixed_point": "int64_t",
+  "scene": "Stump",
+  "images": "images_4",
+  "width": 1245,
+  "height": 825,
+  "splats": 1593548,
+  "pair_capacity": 16776960,
+  "tile": [
+    8,
+    8
+  ],
+  "sh_degree": 0,
+  "mip": false,
+  "ssim_weight": 0.2,
+  "pixel_fraction": 0.25,
+  "mask_source": "NVIDIA STBN global",
+  "slice": 0,
+  "selected_pixels": 256898,
+  "total_pixels": 1027125,
+  "complete_mask_tile_count_range": [
+    12,
+    20
+  ],
+  "selected_weight": 4.0,
+  "variants": {
+    "flat_full": "masked flat with full pixel loop",
+    "tile_compact": "masked per-tile with compact pixel loop",
+    "flat_compact": "masked flat with compact pixel loop"
+  },
+  "warmups_per_variant_per_view": 60,
+  "repetitions_per_variant_per_view": 120,
+  "metric_ms": "rasterize_backward, inclusive of projection and live bucket compaction where applicable",
+  "views": [
+    {
+      "index": 0,
+      "image": "_DSC9213.JPG",
+      "pair_count": 5764531,
+      "tiles": [
+        156,
+        104
+      ],
+      "tile_lengths": {
+        "min": 20.0,
+        "p10": 86.0,
+        "median": 222.0,
+        "p90": 841.0,
+        "max": 1922.0
+      },
+      "max_visited": {
+        "min": 20.0,
+        "p10": 85.0,
+        "median": 194.0,
+        "p90": 444.0,
+        "max": 1206.0
+      },
+      "dense_live_buckets": 127872,
+      "masked_live_buckets": 125258,
+      "selected_max_abs_weight_error": 0.0,
+      "rasterize_backward_ms": {
+        "flat_full": {
+          "min": 1.4755725860595703,
+          "p10": 1.4979839324951172,
+          "median": 1.5032291412353516,
+          "p90": 1.5094280242919922,
+          "max": 2.284526824951172
+        },
+        "tile_compact": {
+          "min": 0.8251667022705078,
+          "p10": 0.8263587951660156,
+          "median": 0.8285045623779297,
+          "p90": 0.8323431015014648,
+          "max": 0.8344650268554688
+        },
+        "flat_compact": {
+          "min": 0.9236335754394531,
+          "p10": 0.9257793426513672,
+          "median": 0.9288787841796875,
+          "p90": 0.9348392486572266,
+          "max": 0.942230224609375
+        }
+      },
+      "nested_medians_ms": {
+        "flat_full": {
+          "projection_backward": 0.13017654418945312,
+          "live_bucket_compaction": 0.023603439331054688
+        },
+        "tile_compact": {
+          "projection_backward": 0.13327598571777344
+        },
+        "flat_compact": {
+          "projection_backward": 0.13017654418945312,
+          "live_bucket_compaction": 0.023603439331054688
+        }
+      },
+      "gradient_agreement": {
+        "flat_full_tile_compact": {
+          "cosine": 1.0,
+          "relative_l2": 0.0,
+          "exact": true
+        },
+        "flat_full_flat_compact": {
+          "cosine": 1.0,
+          "relative_l2": 0.0,
+          "exact": true
+        },
+        "tile_compact_flat_compact": {
+          "cosine": 1.0,
+          "relative_l2": 0.0,
+          "exact": true
+        }
+      }
+    },
+    {
+      "index": 40,
+      "image": "_DSC9253.JPG",
+      "pair_count": 4345766,
+      "tiles": [
+        156,
+        104
+      ],
+      "tile_lengths": {
+        "min": 64.0,
+        "p10": 130.0,
+        "median": 212.0,
+        "p90": 495.0,
+        "max": 1090.0
+      },
+      "max_visited": {
+        "min": 64.0,
+        "p10": 129.0,
+        "median": 207.0,
+        "p90": 380.0,
+        "max": 791.0
+      },
+      "dense_live_buckets": 126637,
+      "masked_live_buckets": 124951,
+      "selected_max_abs_weight_error": 0.0,
+      "rasterize_backward_ms": {
+        "flat_full": {
+          "min": 1.48773193359375,
+          "p10": 1.5032291412353516,
+          "median": 1.5103816986083984,
+          "p90": 1.516580581665039,
+          "max": 1.523733139038086
+        },
+        "tile_compact": {
+          "min": 0.7700920104980469,
+          "p10": 0.7729530334472656,
+          "median": 0.7756948471069336,
+          "p90": 0.7803440093994141,
+          "max": 0.7853507995605469
+        },
+        "flat_compact": {
+          "min": 0.8847713470458984,
+          "p10": 0.8878707885742188,
+          "median": 0.8959770202636719,
+          "p90": 0.9012222290039062,
+          "max": 0.9074211120605469
+        }
+      },
+      "nested_medians_ms": {
+        "flat_full": {
+          "projection_backward": 0.09226799011230469,
+          "live_bucket_compaction": 0.023603439331054688
+        },
+        "tile_compact": {
+          "projection_backward": 0.09417533874511719
+        },
+        "flat_compact": {
+          "projection_backward": 0.09226799011230469,
+          "live_bucket_compaction": 0.023603439331054688
+        }
+      },
+      "gradient_agreement": {
+        "flat_full_tile_compact": {
+          "cosine": 1.0,
+          "relative_l2": 0.0,
+          "exact": true
+        },
+        "flat_full_flat_compact": {
+          "cosine": 1.0,
+          "relative_l2": 0.0,
+          "exact": true
+        },
+        "tile_compact_flat_compact": {
+          "cosine": 1.0,
+          "relative_l2": 0.0,
+          "exact": true
+        }
+      }
+    },
+    {
+      "index": 80,
+      "image": "_DSC9293.JPG",
+      "pair_count": 3251458,
+      "tiles": [
+        156,
+        104
+      ],
+      "tile_lengths": {
+        "min": 45.0,
+        "p10": 105.0,
+        "median": 159.0,
+        "p90": 328.0,
+        "max": 1129.0
+      },
+      "max_visited": {
+        "min": 45.0,
+        "p10": 105.0,
+        "median": 159.0,
+        "p90": 296.0,
+        "max": 738.0
+      },
+      "dense_live_buckets": 101554,
+      "masked_live_buckets": 100689,
+      "selected_max_abs_weight_error": 0.0,
+      "rasterize_backward_ms": {
+        "flat_full": {
+          "min": 1.2073516845703125,
+          "p10": 1.211404800415039,
+          "median": 1.2580156326293945,
+          "p90": 1.2667179107666016,
+          "max": 1.4827251434326172
+        },
+        "tile_compact": {
+          "min": 0.6144046783447266,
+          "p10": 0.6165504455566406,
+          "median": 0.6195306777954102,
+          "p90": 0.6451606750488281,
+          "max": 0.6551742553710938
+        },
+        "flat_compact": {
+          "min": 0.7312297821044922,
+          "p10": 0.7340908050537109,
+          "median": 0.7429122924804688,
+          "p90": 0.7576942443847656,
+          "max": 0.7607936859130859
+        }
+      },
+      "nested_medians_ms": {
+        "flat_full": {
+          "projection_backward": 0.07486343383789062,
+          "live_bucket_compaction": 0.023603439331054688
+        },
+        "tile_compact": {
+          "projection_backward": 0.07677078247070312
+        },
+        "flat_compact": {
+          "projection_backward": 0.07486343383789062,
+          "live_bucket_compaction": 0.023365020751953125
+        }
+      },
+      "gradient_agreement": {
+        "flat_full_tile_compact": {
+          "cosine": 1.0,
+          "relative_l2": 0.0,
+          "exact": true
+        },
+        "flat_full_flat_compact": {
+          "cosine": 1.0,
+          "relative_l2": 0.0,
+          "exact": true
+        },
+        "tile_compact_flat_compact": {
+          "cosine": 1.0,
+          "relative_l2": 0.0,
+          "exact": true
+        }
+      }
+    }
+  ]
+}

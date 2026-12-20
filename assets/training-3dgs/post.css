@@ -46,6 +46,23 @@
 #gs-photo:checked ~ .gs-images a:nth-child(3) { visibility: visible; pointer-events: auto; }
 .gs-figure a:has(img) { cursor: zoom-in; }
 .gs-figure a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.gs-gigi .gs-images { aspect-ratio: 2408 / 1252; background: #35353d; }
+.gs-gigi .gs-images a { position: absolute; inset: 0; }
+.gs-gigi .gs-images img { position: absolute; max-width: none; }
+.gs-gigi-note { font-size: .93rem; line-height: 1.5; margin-top: .6rem; }
+.gs-gigi-note span { display: none; }
+.gs-gigi input:not(#gs-prune):checked ~ .gs-images a:first-child,
+#gs-prune:checked ~ .gs-images a:last-child { visibility: visible; pointer-events: auto; }
+#gs-graph:checked ~ .gs-gigi-note span:nth-child(1),
+#gs-target:checked ~ .gs-gigi-note span:nth-child(2),
+#gs-grads:checked ~ .gs-gigi-note span:nth-child(3),
+#gs-prune:checked ~ .gs-gigi-note span:nth-child(4) { display: block; }
+@media screen {
+  /* Frame details in the original PNGs without requiring additional images. */
+  #gs-target:checked ~ .gs-images a:first-child img { width: 501.67%; left: -207.5%; top: -27.65%; }
+  #gs-grads:checked ~ .gs-images a:first-child img { width: 392.18%; left: -289.41%; top: -133.13%; }
+  #gs-prune:checked ~ .gs-images a:last-child img { width: 255.914%; left: -155.914%; top: -44.46%; }
+}
 .gs-trace { aspect-ratio: 1036 / 375; background: #222; }
 .gs-trace a { position: absolute; inset: 0; }
 .gs-trace img { position: absolute; left: 0; bottom: 0; }
@@ -87,6 +104,8 @@
 }
 @media (max-width: 560px) {
   .gs-compare label { font-size: .84rem; margin-right: .75rem; }
+  .gs-gigi label { font-size: clamp(.76rem, 3.6vw, .88rem); margin-right: .55rem; }
+  .gs-gigi label:last-of-type { margin-right: 0; }
   .gs-triptych span { font-size: .77rem; }
   .gs-figure figcaption { font-size: .84rem; }
   .gs-figure .gs-trace { aspect-ratio: 717 / 375; }
@@ -97,6 +116,7 @@
 }
 @media print {
   .gs-compare label, .gs-compare input { display: none; }
+  .gs-gigi-note { display: none; }
   .gs-figure .gs-images { aspect-ratio: auto; display: flex; gap: 2px; }
   .gs-figure .gs-images a { position: static; visibility: visible; flex: 1; }
   .gs-figure .gs-images img { position: static; width: 100%; }

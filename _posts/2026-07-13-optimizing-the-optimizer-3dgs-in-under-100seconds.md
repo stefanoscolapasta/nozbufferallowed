@@ -41,11 +41,36 @@ I came at this backwards. I work in rendering, and at EA I'd spent a good chunk 
 
 At some point I started playing with [Gigi](https://github.com/electronicarts/gigi) (thank you Alan, I love that thing), heard about Slang and decided to write a little 2D Gaussian trainer. I was going through [TinyDiffRast](https://github.com/JJBannister/tinydiffrast) at the time. If you're a graphics programmer and the whole differentiable rendering thing hasn't quite clicked, give the *Rasterize Then Splat* part a go.
 
-I wanted to be able to put a breakpoint somewhere between “this pixel is too blue” and “move this Gaussian a little to the left”. Writing the whole thing in Slang, with Python recording the work through SlangPy, seemed like a good way of forcing myself to understand what went on in between.
+That was October 2025. By November I could give it a picture and get a bunch of little colored ellipses to arrange themselves into something resembling that picture.
 
-That was October 2025. By November the 2D version worked. I added a dimension in December. By February I had a 3D trainer in Gigi which worked, for a fairly generous definition of the word “worked”, on one scene. I spent March and April getting it to run on its own in SlangPy.
+Here are two screenshots of the Gigi graph from back then. If you click on *Target* you'll see the first big decision I had to make. Tiger or capybara?
 
-Anyhow, here's May 3rd.
+<figure class="gs-figure gs-compare gs-gigi">
+  <fieldset>
+    <legend>My 2D trainer in Gigi</legend>
+    <input type="radio" name="gigi" id="gs-graph" checked><label for="gs-graph">Overview</label>
+    <input type="radio" name="gigi" id="gs-target"><label for="gs-target">Target</label>
+    <input type="radio" name="gigi" id="gs-grads"><label for="gs-grads">Gradients</label>
+    <input type="radio" name="gigi" id="gs-prune"><label for="gs-prune">Pruning</label>
+    <div class="gs-images">
+      <a href="{{ '/assets/first_half_gigi.png' | relative_url }}"><img src="{{ '/assets/first_half_gigi.png' | relative_url }}" width="2408" height="1252" loading="lazy" alt="Gigi graph with a tiger image connected to the trainer. The lower branch bins and sorts 2D Gaussians, renders them and passes nine gradients to the parameter update."></a>
+      <a href="{{ '/assets/other_half_gigi.png' | relative_url }}"><img src="{{ '/assets/other_half_gigi.png' | relative_url }}" width="1904" height="729" loading="lazy" alt="Pruning in Gigi. A prefix sum and scatter pack the surviving Gaussians and their Adam state into matching slots."></a>
+    </div>
+    <div class="gs-gigi-note" aria-live="polite">
+      <span>Orange boxes are compute shaders. Purple boxes are buffers and textures. Follow the wires from left to right, or pick a detail above.</span>
+      <span>The tiger's plugged in. The capybara is waiting its turn.</span>
+      <span>The nine wires below <code>input_gaussians</code> carry the gradients of position (x, y), color (r, g, b), scale (x, y), opacity and rotation. One buffer per component.</span>
+      <span>If I throw away splat 17 and move splat 42 into its slot, I'd better move 42's optimizer history too. Otherwise it inherits 17's bad habits.</span>
+    </div>
+  </fieldset>
+  <figcaption>Full screenshots · <a href="{{ '/assets/first_half_gigi.png' | relative_url }}">Training</a> · <a href="{{ '/assets/other_half_gigi.png' | relative_url }}">Pruning</a></figcaption>
+</figure>
+
+I wanted to be able to put a breakpoint somewhere between “this pixel is too blue” and “move this Gaussian a little to the left”. In Gigi I could actually follow the wire. Have a look at `mean_gradient_accum_x` under *Gradients*. That's the one.
+
+In December I added a dimension. By February I had a 3D trainer in Gigi which worked, for a fairly generous definition of the word “worked”, on one scene. I spent March and April getting it to run on its own, with Python recording the work through SlangPy.
+
+Here's May 3rd.
 
 <figure class="gs-figure">
   <div class="gs-triptych">
@@ -116,7 +141,7 @@ InterlockedAdd(grad_mean_z[g_idx], toFixed(dp_mean.d.z));
 
 The `.d` is the derivative Slang worked out for me. [`toFixed`](https://github.com/electronicarts/perf-gs/blob/66b4267/shaders/common/types.slang#L48-L52) was literally `int(f * 65536.0)`. That let me use integer atomics. It also meant that if a thousand pixels each contributed 0.00001, I'd very carefully add up a thousand zeroes. *When* you round matters.
 
-Three components for position, three for scale, four for the quaternion, one for opacity and three for color. **Fourteen atomic adds**. Per entry I visited. Per pixel.
+Remember the nine wires in Gigi? Going to 3D added a z coordinate, a third scale and replaced one angle with a four-component quaternion. Same opacity, same three colors. **Fourteen atomic adds**. Per entry I visited. Per pixel.
 
 If a splat covers a whole 16×16 tile, that's up to 3,584 read-modify-writes going to the same fourteen addresses, just from this tile. The GPU's pretty good at adding numbers. I've also asked it to make sure 256 threads can update the same numbers without losing anybody's contribution.
 
